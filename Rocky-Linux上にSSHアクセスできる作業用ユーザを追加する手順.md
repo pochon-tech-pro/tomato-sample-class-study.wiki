@@ -75,8 +75,35 @@ soedatetsurou@soedatetsurounoMacBook-Pro ~ % mv /Users/soedatetsurou/.ssh/id_ed2
 soedatetsurou@soedatetsurounoMacBook-Pro ~ % ll /Users/soedatetsurou/.ssh/id_worker*
 -rw-------  1 soedatetsurou  staff  387  8 11 17:43 /Users/soedatetsurou/.ssh/id_worker-rocky
 -rw-r--r--  1 soedatetsurou  staff   82  8 11 17:43 /Users/soedatetsurou/.ssh/id_worker-rocky.pub
+
+
+# 次項で利用するので公開鍵を手元にコピーしておく。
+soedatetsurou@soedatetsurounoMacBook-Pro ~ % cat ~/.ssh/id_worker-rocky.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKo0EqElRzQ5CK4jF2m4iFlreNF6PYhmTNKfRfpy0ndA
 ```
 
+## 4. (リモート側）作業用ユーザのディレクトリ上に公開鍵を登録しておく
+```sh
+# 作業ユーザになる
+root@x162-43-7-42 ~]# su worker-rocky
 
+# 作業用ユーザのホームディレクトリに移動する
+[worker-rocky@x162-43-7-42 root]$ cd ~/
+
+# .sshディレクトリを作成する
+[worker-rocky@x162-43-7-42 ~]$ mkdir .ssh
+
+# 権限を700に変更する
+[worker-rocky@x162-43-7-42 ~]$ chmod 700 .ssh
+
+# 公開鍵を登録する
+[worker-rocky@x162-43-7-42 ~]$ cd .ssh
+[worker-rocky@x162-43-7-42 .ssh]$ vi authorized_keys
+# 3.でコピーした公開鍵を貼り付ける
+
+# 権限を600に変更する
+[worker-rocky@x162-43-7-42 .ssh]$ chmod 600 authorized_keys
+
+````
 ### 参考サイト
 https://zenn.dev/pino0701/articles/vps_initial_setting
