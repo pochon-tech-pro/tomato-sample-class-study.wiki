@@ -103,7 +103,21 @@ root@x162-43-7-42 ~]# su worker-rocky
 
 # 権限を600に変更する
 [worker-rocky@x162-43-7-42 .ssh]$ chmod 600 authorized_keys
+```
 
-````
+## 4. (ローカルPC）作業用ユーザでSSHできるか確認する。
+~/.ssh/configを以下のように設定しておくと楽にsshできる
+
+
+<img width="449" alt="スクリーンショット 2024-08-11 17 58 22" src="https://github.com/user-attachments/assets/7e51b574-f321-4ca5-bd9d-b3d57ea4980d">
+
+```
+soedatetsurou@soedatetsurounoMacBook-Pro ~ % ssh xserver-worker-rocky
+Activate the web console with: systemctl enable --now cockpit.socket
+
+Last login: Sun Aug 11 17:57:51 2024 from 126.216.10.93
+[worker-rocky@x162-43-7-42 ~]$
+```
+
 ### 参考サイト
 https://zenn.dev/pino0701/articles/vps_initial_setting
