@@ -2,7 +2,7 @@
 
 ## 1. (リモート側）rootでリモートにアクセスする
 
-```sh:
+```code:sh
 soedatetsurou@soedatetsurounoMacBook-Pro ~ % ssh xserver
 Activate the web console with: systemctl enable --now cockpit.socket
 
