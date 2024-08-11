@@ -34,6 +34,29 @@
 ### 9. 6桁の数字を入力
 ![スクリーンショット 2024-08-11 16 30 40](https://github.com/user-attachments/assets/4cba73f3-8f21-46f2-a9cd-9830f3ce5535)
 
+### 10. Githubとの連携が完了する
+![スクリーンショット 2024-08-11 16 30 55](https://github.com/user-attachments/assets/a937f137-ece8-47cb-a532-e84c81821bdb)
+
+### 11.サブスクライブしてみる
+![スクリーンショット 2024-08-11 16 31 55](https://github.com/user-attachments/assets/6d1bccc3-2bb8-4052-b3e5-470bfb9b0e06)
+
+### 12. Install Github Appでレポジトリの連携する。
+![スクリーンショット 2024-08-11 16 33 36](https://github.com/user-attachments/assets/9cb548ba-9d41-42af-a111-eeb33538da9d)
+
+### 13. 連携させたいレポジトリを選択して承認
+![スクリーンショット 2024-08-11 16 34 00](https://github.com/user-attachments/assets/2c7cae3b-104d-4bdd-a46e-b8e6851c6b7d)
+
+### 14. サブスクライブが完了する
+![スクリーンショット 2024-08-11 16 34 17](https://github.com/user-attachments/assets/20dcae72-5833-42f1-84bb-450eaf8c4b6f)
+
+### 15. Slackの特定のチャンネルにも連携できるようにする。
+該当のSlackチャンネルで以下の入力をする
+![スクリーンショット 2024-08-11 16 36 59](https://github.com/user-attachments/assets/1164da0f-da8e-4da4-ad0a-4c536b90eed6)
+
+### 16. サブスクライブが完了する
+![スクリーンショット 2024-08-11 16 37 10](https://github.com/user-attachments/assets/2a4f9c86-1e60-4d27-89b7-8541fbb82d47)
+
+
 
 
 ### 参考サイト
