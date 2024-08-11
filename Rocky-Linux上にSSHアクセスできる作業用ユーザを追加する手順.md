@@ -76,3 +76,7 @@ soedatetsurou@soedatetsurounoMacBook-Pro ~ % ll /Users/soedatetsurou/.ssh/id_wor
 -rw-------  1 soedatetsurou  staff  387  8 11 17:43 /Users/soedatetsurou/.ssh/id_worker-rocky
 -rw-r--r--  1 soedatetsurou  staff   82  8 11 17:43 /Users/soedatetsurou/.ssh/id_worker-rocky.pub
 ```
+
+
+### 参考サイト
+https://zenn.dev/pino0701/articles/vps_initial_setting
